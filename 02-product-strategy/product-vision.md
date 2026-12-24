@@ -1,59 +1,72 @@
 # LaunchLoop — Product Vision
 
 **Status:** Working hypothesis — not validated with target customers  
-**Version:** 0.2
+**Version:** 0.3
 
 ## Vision statement
 
-Help software delivery teams manage the business and delivery consequences of client-requested changes with clearer impact assessments, traceable decisions and coordinated approvals—while keeping engineering execution in the tools they already use.
+Help product and delivery managers maintain a clear, connected understanding of their projects by turning fragmented project information into useful, traceable intelligence.
 
 ## Product concept
 
-LaunchLoop is a proposed workflow layer for client-facing software delivery teams. It would investigate the process between receiving a change request and reflecting an approved decision in delivery plans.
+LaunchLoop is a proposed AI-powered project intelligence layer. It aims to connect and interpret information that may live across project-management tools, spreadsheets, documents and team conversations.
 
-The concept may connect client requests, agreed scope, effort and timeline assessments, stakeholder approvals and existing engineering work. Integration with tools such as Jira is a strategic hypothesis: LaunchLoop should complement established delivery systems rather than recreate their task-management capabilities.
+The product concept focuses on four related capability areas:
 
-AI may assist with extracting request details, preparing impact summaries, identifying missing information and drafting communications. People remain accountable for estimates, commercial commitments, prioritisation and approvals.
+1. **Project knowledge:** organise requirements, deliverables, owners, milestones and dependencies.
+2. **Project intelligence:** summarise progress and surface blockers, risks, unanswered questions and items needing attention.
+3. **Change intelligence:** connect requirement changes to potentially affected scope, tasks, dependencies and delivery commitments.
+4. **Decision intelligence:** maintain traceable decisions, approvals, rationale and follow-up actions.
+
+AI may assist with extracting information, summarising updates, identifying relationships, highlighting inconsistencies and drafting documentation. Users remain responsible for validating information and making consequential decisions.
 
 ## Intended users (hypotheses)
 
-- Client stakeholders who request changes and need clear status and implications.
-- Delivery managers or project managers who coordinate scope, timelines and client expectations.
-- Business analysts or product managers who clarify requirements and assess change requests.
-- Engineering leads who provide feasibility, dependency and effort input.
-- Commercial or account stakeholders who may approve changes to cost or contractual scope.
+- Product managers who coordinate requirements, priorities, decisions and delivery.
+- Project or delivery managers who oversee milestones, dependencies, risks and client expectations.
+- Business analysts who clarify requirements and maintain traceability.
+- Engineering leads who provide implementation status, effort and dependency context.
+- Client stakeholders who need visibility into agreed requirements, decisions and progress.
 
-The buyer, day-to-day user and approver may be different roles. This needs validation.
+The primary user, buyer and budget owner may differ. This needs validation.
 
 ## Value proposition (to validate)
 
-- **For delivery teams:** a clearer, more consistent process for assessing and coordinating change requests.
-- **For clients:** transparent explanations of options, impacts, decisions and next steps.
-- **For engineering teams:** preserve the existing execution workflow while receiving better-defined, approved changes.
-- **For business stakeholders:** a traceable record of scope decisions and their rationale.
+- **For product managers:** less time reconstructing project context and more clarity about what needs attention.
+- **For delivery managers:** a consolidated view of progress, risks, dependencies and changes.
+- **For engineering teams:** clearer context and traceability without duplicating their existing execution workflow.
+- **For clients:** more understandable visibility into requirements, decisions and delivery updates.
 
-## Strategic boundaries
+## Strategic positioning
 
-- Do not replace Jira, Linear or other engineering execution systems in the initial concept.
-- Do not assume an integration is automatically valuable; validate the actual handoffs and data needs.
-- Do not make AI the authority for effort estimates, delivery dates, pricing or approvals.
-- Do not build a generic chatbot or a full project-management suite.
+LaunchLoop should complement existing systems rather than become another full project-management suite.
+
+- Project-management systems such as Jira may remain the system of record for engineering tasks and delivery execution.
+- Documentation platforms and shared files may remain sources of detailed project knowledge.
+- LaunchLoop's proposed role is to connect, interpret and surface relevant information across those sources.
+
+Integration is a hypothesis to validate. The product should not assume that every customer needs another workspace or that all information can be accessed reliably.
 
 ## Core problem hypothesis
 
-In some client-facing software delivery engagements, a change request may be recorded as a task, while its implications for agreed scope, effort, cost, timeline and approval are handled across separate conversations or documents. This may create coordination overhead or unclear commitments.
+Product and delivery managers may spend significant time consolidating project information from multiple tools and reconstructing the context behind progress, risks, decisions and changing requirements. This may make it harder to maintain an accurate, shared picture of project health and identify what needs attention.
 
 **This is an unvalidated hypothesis, not an established industry fact.**
 
+## Initial scope principle
+
+The long-term vision spans project knowledge, project intelligence, change intelligence and decision intelligence. The first release must focus on one validated, high-value workflow rather than attempting to deliver the entire vision.
+
 ## Vision risks
 
-1. Existing Jira configurations or agency-specific tools may already manage change control adequately.
-2. The workflow may vary too much by contract type, project model or agency size.
-3. Teams may resist another workspace even if it integrates with existing tools.
-4. The necessary commercial and delivery data may be sensitive or difficult to connect.
-5. AI-generated impact summaries may omit constraints or create false confidence.
-6. The buyer, user and budget owner may be different people.
+1. Existing project-management and documentation tools may already provide sufficient consolidated visibility.
+2. The product may become a broad dashboard with little differentiated value.
+3. Integrations may be difficult because of permissions, inconsistent data models or customer-specific configurations.
+4. AI summaries may omit context, misinterpret stale information or surface false risks.
+5. Teams may not trust automatically generated or inferred project status.
+6. A new workspace may add more administration instead of reducing it.
+7. The buyer, primary user and budget owner may be different people.
 
 ## Validation needed
 
-Interview delivery managers, project managers, business analysts, engineering leads and client stakeholders. Ask them to walk through recent real change requests, from initial request to final decision and delivery update. Inspect current artefacts and handoffs where possible. Determine what Jira already handles, what happens outside it, how often the gap occurs and what consequences it creates.
+Interview product managers and delivery managers about their actual weekly workflows. Ask them to demonstrate how they answer questions such as: What changed? What is blocked? Which decisions are pending? What is at risk? Which commitments are affected? Identify the tools and manual steps involved, the consequences of missing information, and what current products already do well.
