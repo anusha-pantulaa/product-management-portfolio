@@ -1,48 +1,101 @@
-# Product Management Portfolio
+# Notion Personal Productivity — Product Case Study
 
-A focused portfolio demonstrating practical product management skills through a small number of evidence-aware case studies.
+> **Independent PM portfolio concept | December 2026**
 
-## Featured case study: Improving Notion's Personal Productivity Experience
+## Executive summary
 
-**Product:** Notion  
-**Focus:** Personal habit tracking, life planning and consistency
+**Problem:** A personal productivity workspace can become a project of its own. One firsthand Notion user described spending too much time configuring dashboards, recreating attractive templates and changing layouts, while the original goals and routines get sidelined. The system then becomes difficult to maintain and may be abandoned or rebuilt.
 
-This independent case study explores how Notion could better help people turn personal goals into consistent daily actions, without spending excessive time building and maintaining elaborate workspaces.
+**Opportunity:** Help people move from intention to consistent action with less setup and maintenance.
 
-The starting point is a firsthand user experience: too much manual setup, repeated customisation inspired by attractive templates, difficulty sustaining routines, and eventually abandoning or rebuilding the system.
+**Proposed direction:** A lightweight personal productivity flow: guided goal-to-action setup, quick daily check-ins and a forgiving weekly reset that helps users resume after missed days.
 
-These observations are an initial problem hypothesis from one user's experience. They are not presented as validated findings about all Notion users.
+**Evidence note:** The firsthand account is from one user. The five profiles in the research document are explicitly simulated scenarios—not real interviewees, interviews or survey results. No population-level conclusions or measured impact are claimed.
 
-**Working opportunity:** Reduce the effort between deciding to organise your life and actually following through on your plans.
+## At a glance
 
-## Case study deliverables
-
-1. [Problem definition](notion-personal-productivity/01-problem-definition.md) — user, context, observed friction and problem hypothesis.
-2. [Solution and user experience](notion-personal-productivity/02-solution-and-user-experience.md) — proposed experience and key user journey.
-3. [PRD and user stories](notion-personal-productivity/03-prd-and-user-stories.md) — requirements, stories and acceptance criteria.
-4. [Prioritisation and decisions](notion-personal-productivity/04-prioritisation-and-decisions.md) — MVP scope, trade-offs and success measures.
-
-## Product management principles
-
-- Start with a real user problem, not a preferred feature or technology.
-- Separate observed experience from assumptions and validated findings.
-- Keep the solution focused on user outcomes.
-- Make scope and trade-offs explicit.
-- Define how success could be measured before claiming impact.
-- Do not invent research findings, metrics or product performance.
-
-## Current status
-
-| Deliverable | Status |
+| | |
 |---|---|
-| Problem definition | Initial draft based on firsthand experience |
-| Solution and user experience | Initial concept; needs refinement |
-| PRD and user stories | To be developed |
-| Prioritisation and decisions | To be developed |
+| Product | Notion |
+| Product area | Personal habit tracking and life planning |
+| Target segment | People using Notion for personal goals, habits and routines |
+| Core outcome | Spend less time managing the system and more time following through |
+| MVP direction | Guided setup + lightweight check-in + resume after missed days |
+| Status | Concept; requires real user validation and usability testing |
 
-## About this portfolio
+## The problem, visually
 
-The goal is to demonstrate the ability to understand users, frame problems, define useful product experiences, translate needs into requirements, prioritise work and make reasoned product decisions.
+```mermaid
+flowchart LR
+ A["See an inspiring template"] --> B["Spend time recreating it"]
+ B --> C["Customise instead of acting"]
+ C --> D["Daily upkeep feels heavy"]
+ D --> E["Miss updates / lose momentum"]
+ E --> F["Abandon or rebuild"]
+```
 
+## Proposed experience
 
-<!-- portfolio restructuring in progress -->
+```mermaid
+flowchart TD
+ A["Choose a personal goal"] --> B["Turn it into a small repeatable action"]
+ B --> C["One-step daily check-in"]
+ C --> D["Weekly review"]
+ D --> E{"Plan still realistic?"}
+ E -- "Yes" --> F["Continue"]
+ E -- "No" --> G["Adjust the action"]
+ G --> C
+ F --> C
+```
+
+## MVP: three things to get right
+
+1. **Start without designing:** Guided setup with sensible defaults.
+2. **Make progress easy to record:** A lightweight daily check-in.
+3. **Help users recover:** Resume or adjust after a missed day without rebuilding.
+
+## Evidence and confidence
+
+- **Observed firsthand:** Manual setup feels excessive; aesthetic customisation can displace the original goal; maintaining the system becomes difficult; the user wants help being consistent.
+- **Possible barriers named by the user:** Forgetting, low motivation, over-planning, unclear progress and discouragement after a missed day.
+- **Not validated:** How common these problems are among Notion users, which friction matters most across users, and whether the proposed flow improves sustained use.
+- **Research exercise:** Five fictional archetypes are provided for practising synthesis. They must not be described as completed interviews.
+
+## Five-step PM proof
+
+| Step | Deliverable |
+|---|---|
+| 1. Write a PRD | [PRD](notion-personal-productivity/02-prd-and-user-stories.md) |
+| 2. User stories + acceptance criteria | Included in the PRD |
+| 3. Interview five users + summarise learning | [Research scenarios and interview plan](notion-personal-productivity/03-user-research.md) — simulated scenarios, not completed interviews |
+| 4. Decide what to cut | [Scoping and prioritisation](notion-personal-productivity/04-scoping-and-prioritisation.md) |
+| 5. Publish a short case study | This README is the concise public-facing case study; adapt it for LinkedIn or a personal site |
+
+## How success would be evaluated
+
+Proposed measures—not achieved results:
+- Time for a new user to reach a usable setup.
+- Time and number of steps for a daily check-in.
+- Completion of a weekly review.
+- Ability to resume after a missed day without rebuilding.
+- Continued use over a defined period, compared with an agreed baseline.
+
+The PRD includes provisional usability-test targets, not claims about current Notion performance.
+
+## Product decisions
+
+- Solve the workflow problem before adding more features.
+- Reuse Notion's existing building blocks where possible.
+- Prioritise lower setup and maintenance effort over visual customisation.
+- Do not add AI, streaks, notifications or gamification without evidence.
+- Validate with five real Notion users before treating simulated themes as findings.
+
+## Supporting documents
+
+- [PRD and user stories](notion-personal-productivity/02-prd-and-user-stories.md)
+- [User research: scenarios + interview guide](notion-personal-productivity/03-user-research.md)
+- [Scoping and prioritisation](notion-personal-productivity/04-scoping-and-prioritisation.md)
+
+---
+
+*Independent concept based on personal experience. Not affiliated with or endorsed by Notion. Simulated research is not a substitute for primary research.*
