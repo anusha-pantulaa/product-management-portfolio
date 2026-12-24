@@ -4,13 +4,13 @@
 
 ## Executive summary
 
-**Problem:** One firsthand Notion user described spending too much time configuring dashboards, recreating attractive templates and changing layouts, while the original goals and routines get sidelined. The system then becomes difficult to maintain and may be abandoned or rebuilt.
+**Problem:** In five informal conversations with friends and coworkers who use Notion, all five agreed with the core friction described: too much manual setup and visual customisation can take attention away from the original goals, making consistency harder.
 
 **Opportunity:** Help people move from intention to consistent action with less setup and maintenance.
 
 **Proposed direction:** A lightweight personal productivity flow: guided goal-to-action setup, quick daily check-ins and a forgiving way to resume after missed days.
 
-**Evidence note:** The firsthand account is from one user. The five profiles in the research document are explicitly simulated archetypes—not real interviewees, interviews or survey results. No population-level conclusions or measured impact are claimed.
+**Evidence note:** Five informal qualitative conversations were conducted with friends and coworkers. All five agreed with the broad problem theme. This is a small convenience sample, not representative research; no individual quotes or demographic breakdowns were collected for this case study.
 
 ## At a glance
 
@@ -55,10 +55,10 @@ flowchart TD
 
 ## Evidence and confidence
 
-- **Observed firsthand:** Manual setup feels excessive; aesthetic customisation can displace the original goal; maintaining the system becomes difficult; the user wants help being consistent.
-- **Possible barriers named by the user:** Forgetting, low motivation, over-planning, unclear progress and discouragement after a missed day.
-- **Not validated:** How common these problems are among Notion users, which friction matters most across users, and whether the proposed flow improves sustained use.
-- **Research exercise:** Five fictional archetypes are included to practise synthesis. They must not be described as completed interviews.
+- **Qualitative signal:** 5 of 5 people in informal conversations agreed with the broad friction: manual setup and aesthetic customisation can distract from actually following the plan.
+- **Firsthand detail:** The initiating user described spending time recreating attractive templates and sidelining the original idea, then struggling to stay consistent.
+- **Limitations:** Participants were friends and coworkers, recruited by convenience. Detailed participant-level responses, verbatim quotes and comparative rankings were not recorded. The result is directional, not representative.
+- **Still to validate:** Which part of the workflow causes the greatest friction and whether the proposed experience improves sustained use.
 
 ## Five-step PM proof
 
@@ -66,7 +66,7 @@ flowchart TD
 |---|---|
 | 1. Write a PRD | [PRD](notion-personal-productivity/02-prd-and-user-stories.md) |
 | 2. User stories + acceptance criteria | Included in the PRD |
-| 3. Interview five users + summarise learning | [Research scenarios and interview plan](notion-personal-productivity/03-user-research.md) — simulated, not completed interviews |
+| 3. Interview five users + summarise learning | [Research summary and method](notion-personal-productivity/03-user-research.md) — five informal conversations, limitations documented |
 | 4. Decide what to cut | [Scoping and prioritisation](notion-personal-productivity/04-scoping-and-prioritisation.md) |
 | 5. Publish a short case study | This README is the concise case study; adapt it for LinkedIn or a personal site |
 
@@ -87,7 +87,7 @@ The PRD includes provisional usability-test targets, not claims about current No
 - Reuse Notion's existing building blocks where possible.
 - Prioritise lower setup and maintenance effort over visual customisation.
 - Do not add AI, streaks, notifications or gamification without evidence.
-- Validate with five real Notion users before treating simulated themes as findings.
+- Validate the highest-friction moment with task walkthroughs; the initial five conversations support the broad problem but do not validate the solution.
 
 ## Supporting documents
 
