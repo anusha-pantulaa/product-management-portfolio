@@ -4,9 +4,11 @@ A practical portfolio documenting product discovery, strategy, prioritisation, r
 
 ## Featured case study: LaunchLoop
 
-**LaunchLoop** is a working concept for an AI-assisted product delivery and feedback intelligence platform.
+**LaunchLoop** is an independent concept for an AI-powered project intelligence platform.
 
-It explores how software product and engineering teams might manage client feedback, evolving requirements and delivery decisions more effectively, while keeping product judgement and approvals with people.
+It explores how product and delivery managers might maintain a connected understanding of project requirements, deliverables, progress, decisions, risks and changes when information is distributed across documents, spreadsheets and delivery tools.
+
+The strategic direction is to complement existing systems such as Jira and documentation platforms, not replace their core execution capabilities.
 
 This is an independent portfolio concept. It is not affiliated with or representative of any specific company.
 
@@ -16,6 +18,7 @@ This is an independent portfolio concept. It is not affiliated with or represent
 - Separate evidence, interpretation, assumptions and open questions.
 - Optimise for measurable customer and business outcomes, not feature volume.
 - Use AI to assist synthesis and repetitive work; keep consequential decisions reviewable by people.
+- Integrate with existing workflows where that creates clear customer value.
 - Validate desirability, usability, feasibility and business viability before scaling a solution.
 - Make trade-offs explicit and record why decisions were made.
 
@@ -34,7 +37,7 @@ This is an independent portfolio concept. It is not affiliated with or represent
 | Workstream | Status |
 |---|---|
 | Product discovery | In progress; hypotheses require validation |
-| Product strategy | Initial working draft |
+| Product strategy | Initial working draft; project intelligence direction selected |
 | Requirements and solution design | Not started |
 | MVP and validation | Not started |
 
