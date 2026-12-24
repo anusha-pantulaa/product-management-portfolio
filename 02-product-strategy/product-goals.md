@@ -5,39 +5,41 @@
 
 ## Product outcome hypothesis
 
-Reduce the coordination effort and loss of context involved in turning incoming client feedback into understood, traceable product decisions.
+Reduce the time and effort product and delivery managers spend reconstructing project context, while improving their ability to identify important changes, risks and decisions requiring attention.
 
 ## Candidate outcomes and metrics
 
 | Outcome | Candidate metric | How it could be measured | Caution |
 |---|---|---|---|
-| Faster feedback triage | Median time from feedback receipt to reviewed classification | Timestamp intake and human review | Faster is not better if accuracy falls |
-| Better context retention | % of feedback items linked to a relevant requirement, decision or delivery item | Audit a sample of records | Link existence does not prove link quality |
-| Less repetitive coordination | Time spent manually consolidating feedback per project per week | Before/after time study | Self-reported estimates may be biased |
-| Higher decision clarity | % of sampled items with owner, rationale and next step recorded | Structured quality review | Completeness is a proxy, not customer value |
-| Safe AI assistance | Human correction rate; material omission/error rate in AI outputs | Review sampled AI suggestions | Define severity and sampling method before setting thresholds |
+| Faster project understanding | Time required to answer a defined set of project-status questions | Timed task using current workflow and prototype | Faster answers must remain accurate |
+| Better information traceability | % of sampled requirements, decisions and changes linked to relevant source records | Audit a sample of linked records | A link existing does not prove it is correct |
+| Earlier risk awareness | Time between an identifiable risk signal and its acknowledgement by an owner | Compare source event and acknowledgement timestamps | Detection depends on signal availability and agreed risk definitions |
+| Less manual consolidation | Time spent gathering and reconciling project updates per week | Before/after time study | Self-reported estimates may be biased |
+| Better decision follow-through | % of decisions with owner, rationale and next action recorded | Structured quality review | Documentation completeness is a proxy, not the outcome itself |
+| Safe AI assistance | Material error/omission rate and human correction rate in AI outputs | Review a representative sample | Define severity and sampling method before setting thresholds |
 
 ## North Star candidate
 
-**Feedback items reaching a documented, human-reviewed disposition within an agreed service window.**
+**Project questions answered accurately with traceable, current source information.**
 
-This is a candidate, not a final North Star metric. It could incentivise superficial closure, so pair it with quality guardrails: reopen rate, correction rate, stakeholder satisfaction and unresolved-item age.
+This is a candidate metric, not a final North Star. It needs a precise definition of the questions, accuracy threshold, freshness expectations and user value. Avoid rewarding answer volume or speed at the expense of correctness.
 
 ## Guardrail metrics
 
-- Incorrect classification rate by category.
-- Material omissions in AI-generated summaries.
-- Duplicate suggestions that merge distinct issues.
+- Incorrect or unsupported statements in AI-generated summaries.
+- Material omissions in risk or change summaries.
+- Stale information presented as current.
+- Incorrect links between requirements, tasks, decisions or source records.
 - Percentage of AI suggestions rejected or materially edited.
 - Unauthorised access or cross-client data exposure incidents.
 - User-reported trust and usefulness.
 
 ## Goal-setting approach
 
-1. Observe the current workflow and establish a baseline.
-2. Agree which feedback types and projects are in scope.
-3. Define operationally precise metric events.
+1. Observe how target users currently gather project context and establish a baseline.
+2. Identify a narrow set of recurring, high-value project questions.
+3. Define what counts as an accurate, current and traceable answer.
 4. Set targets only after baseline and stakeholder expectations are understood.
-5. Review metric quality to ensure speed does not undermine accuracy, transparency or trust.
+5. Review metric quality to ensure efficiency does not undermine accuracy, transparency or trust.
 
-**Do not present any numeric targets or performance improvements as achieved results.**
+**Do not present numeric targets or performance improvements as achieved results.**
