@@ -1,6 +1,6 @@
 # Scoping and Prioritisation — What to Build, What to Cut
 
-**Status:** Initial product judgement based on one firsthand account and unvalidated hypotheses.
+**Status:** Initial product judgement informed by one detailed firsthand account and five informal conversations. All five agreed with the broad problem theme; the proposed solution remains unvalidated.
 
 ## Decision principle
 The product's job is not to create the most complete personal productivity system. It is to reduce friction between deciding to do something and following through. Prioritise the smallest coherent experience that removes unnecessary setup, makes progress recording lightweight and lets users resume after missed days. Revisit priorities after real interviews and prototype testing.
@@ -59,7 +59,7 @@ This is a discussion aid, not a precise forecast. Do not assign scores until res
 
 | Risk | Mitigation |
 |---|---|
-| Problem is specific to one user | Conduct five real interviews |
+| Convenience sample may not represent wider Notion users | Recruit beyond friends/coworkers and observe real workflows |
 | Existing Notion features already solve it | Audit product and test discoverability |
 | Guided setup feels restrictive | Make defaults optional and editable |
 | Tracking creates guilt or pressure | Use neutral language; avoid punitive streak mechanics |
@@ -70,10 +70,10 @@ This is a discussion aid, not a precise forecast. Do not assign scores until res
 | Decision | Rationale | Confidence |
 |---|---|---|
 | Focus on personal productivity | Matches firsthand use case | High for case-study scope |
-| Frame setup and maintenance as core problem | Directly described by one user | Low-to-medium; one-person evidence |
+| Frame setup and maintenance as core problem | One detailed account plus agreement from five informal participants | Medium for this small group; limited generalisability |
 | Explore guided, low-maintenance workflow | Plausible response | Low; untested |
 | Keep AI out of MVP | No evidence it is needed | Medium as a scope decision |
-| Do not claim five interviews occurred | Research scenarios are synthetic | High; evidence integrity |
+| Treat five informal conversations as directional qualitative evidence, not representative research | Small convenience sample; no detailed participant-level data collected | High; evidence integrity |
 
 ## What would change the decision?
 - Real users say setup is easy but reminders or planning are the main issue.
