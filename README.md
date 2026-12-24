@@ -43,3 +43,6 @@ These observations are an initial problem hypothesis from one user's experience.
 ## About this portfolio
 
 The goal is to demonstrate the ability to understand users, frame problems, define useful product experiences, translate needs into requirements, prioritise work and make reasoned product decisions.
+
+
+<!-- portfolio restructuring in progress -->
