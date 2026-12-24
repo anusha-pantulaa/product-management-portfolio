@@ -9,7 +9,7 @@ Explore a lightweight personal productivity flow that reduces the effort require
 ## Problem
 A firsthand Notion user reported spending too much time manually setting up and customising personal productivity dashboards, often recreating attractive layouts found elsewhere. This distracts from the original goals. The system can become burdensome to maintain, leading to missed updates, abandonment or starting over.
 
-**Evidence boundary:** One user's experience only. Prevalence, severity and causes across Notion users require real interviews.
+**Evidence:** Five informal conversations with friends and coworkers who use Notion; all five agreed with the broad setup/customisation-versus-follow-through problem. This small convenience sample supports further exploration, but does not establish prevalence or validate the proposed solution.
 
 ## Target user and job to be done
 **Initial segment:** People using Notion for personal organisation who want to manage habits, routines and longer-term goals without building and maintaining a complex workspace.
@@ -104,7 +104,7 @@ No baseline or outcome data currently exists. These are **provisional usability-
 For sustained use, run an opt-in pilot and measure weekly active use and return after a missed planned action. A short usability test cannot prove long-term habit formation.
 
 ## Assumptions, dependencies and risks
-**Assumptions:** Setup and maintenance effort matter to a wider segment; guided defaults are preferable to a blank canvas for this use case; users value resuming without losing history.
+**Assumptions:** The five conversations indicate that the problem is recognisable among this small group. Guided defaults are preferable to a blank canvas for this use case; users value resuming without losing history. These solution assumptions remain untested.
 
 **Dependencies:** Audit current Notion capabilities; validate with real users; review accessibility and mobile usability.
 
@@ -117,8 +117,8 @@ For sustained use, run an opt-in pilot and measure weekly active use and return 
 - What does meaningful consistency look like without creating guilt?
 
 ## Release approach
-1. Interview five real users and inspect their current workflows.
-2. Validate the highest-friction moment and audit current Notion capabilities.
+1. Conducted five informal conversations; all five agreed with the broad problem theme.
+2. Next, inspect current Notion capabilities and observe how users actually set up and update their trackers.
 3. Prototype guided setup and daily check-in.
-4. Test with five users; revise based on observed task completion and confusion.
+4. Test the prototype with five users; revise based on observed task completion and confusion.
 5. Pilot only after privacy, accessibility and feasibility review.
