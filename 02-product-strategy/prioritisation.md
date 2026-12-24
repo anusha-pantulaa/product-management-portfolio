@@ -4,67 +4,67 @@
 
 ## Decision context
 
-The first concept overlapped with existing product-management and engineering tools. The current strategic direction is to investigate a narrower workflow around client-requested scope changes, while integrating with existing systems rather than replacing them.
+The selected long-term direction is **project intelligence**: helping product and delivery managers maintain a connected understanding of the project across requirements, progress, decisions, risks and changes.
 
-The key question is whether teams experience a meaningful gap between recording an engineering task and evaluating, approving and communicating its business and delivery implications.
+This is not a commitment to build a broad project-management replacement. The immediate product question is which recurring PM workflow is sufficiently painful, underserved and feasible to address first.
 
 ## Candidate opportunities
 
 | Opportunity | Potential user value | Main uncertainty | Initial stance |
 |---|---|---|---|
-| Change-request intake and clarification | Capture a request with enough context to assess it | Are requests routinely incomplete or scattered? | Investigate |
-| Scope and delivery impact assessment | Bring effort, dependencies, timeline and scope implications into one review | Are impacts difficult to assess or communicate today? | Investigate |
-| Client review and approval traceability | Record options, decisions, approvers and rationale | Is the current approval process genuinely fragmented? | Investigate |
-| Jira/Linear integration | Link approved changes to existing engineering work | Which system is authoritative, and what data/API access is available? | Validate feasibility |
-| AI-assisted change summaries | Reduce manual synthesis of request details and impact inputs | Can AI produce reliable summaries from available context? | Explore after workflow validation |
-| Autonomous estimates or approvals | Automatically decide cost, priority or delivery dates | High risk; requires judgement, authority and commercial context | Exclude from initial concept |
-| Full project-management replacement | Replace task tracking, planning and delivery tools | Broad scope, high switching costs and weak differentiation | Exclude |
+| Project context and knowledge consolidation | Find key requirements, decisions, owners and milestones without manually searching multiple sources | How fragmented is information, and how often does this cause meaningful effort or errors? | Investigate |
+| Project status synthesis | Prepare a current summary of progress, blockers, dependencies and outstanding actions | Do current tools already provide a trusted view? | Investigate |
+| Change and requirement traceability | Understand what changed and which requirements, tasks or commitments may be affected | Can relationships be identified accurately from available data? | Investigate |
+| Decision and approval history | Find what was decided, why, by whom and what happens next | Is missing decision context a recurring, consequential problem? | Investigate |
+| Risk and attention signals | Surface stale updates, unresolved dependencies and potential delivery risks | Can useful signals be defined without creating alert fatigue? | Explore |
+| AI-generated documentation | Draft structured requirements, meeting summaries and project updates | Does this reduce work, and can outputs be trusted and maintained? | Explore |
+| Autonomous project decisions | Automatically change priorities, estimates or delivery commitments | High risk; requires authority, context and human judgement | Exclude from initial concept |
+| Full project-management replacement | Replace task tracking, planning and collaboration tools | Broad scope, high switching costs and weak differentiation | Exclude |
 
-## Current discovery focus
+## Strategic positioning: intelligence layer, not replacement suite
 
-Investigate the end-to-end **client change-request workflow**:
+LaunchLoop should investigate how to connect and interpret information across existing project tools and documentation sources. Systems such as Jira may continue to own engineering tasks and execution.
 
-1. A client raises a request.
-2. The team clarifies the intended outcome and missing details.
-3. Relevant scope, dependencies and delivery context are gathered.
-4. Engineering and delivery stakeholders assess possible impacts.
-5. The client and authorised business stakeholders review options.
-6. A decision and rationale are recorded.
-7. If approved, the change is reflected in the existing delivery system.
-8. The client receives an updated commitment or next step.
+The proposed differentiation is not another board or document editor. It is helping users answer project questions with current, connected and traceable information.
 
-This sequence is a research prompt, not a claim that every agency follows the same process.
+Integration is a hypothesis, not a foregone conclusion. Research may show that better configuration of existing tools or a lightweight workflow change solves the problem more effectively.
 
-## Strategic choice: integrate, do not replace
+## Choosing the first use case
 
-The current product hypothesis is to complement systems such as Jira or Linear. A potential differentiation area is the cross-functional change-control workflow around engineering work—not another backlog, board or roadmap.
+Evaluate candidate workflows using:
 
-Integration is not yet a confirmed solution. Research may show that a Jira configuration, workflow automation or process change is sufficient and that a standalone product is unnecessary.
+1. **Frequency:** How often does the user perform this work?
+2. **Pain and consequence:** What time, rework, delay or decision risk does it create?
+3. **Current alternatives:** How well do existing tools and manual workarounds solve it?
+4. **Data availability:** Can the required information be accessed with permission and kept current?
+5. **Trust requirements:** Can AI outputs be verified against source information?
+6. **Feasibility:** Can a narrow experience deliver value without building a new system of record?
 
-## Prioritisation method
+Do not assign numeric RICE scores until reach, impact, confidence and effort can be estimated credibly.
 
-Use a two-step method:
+## Discovery questions
 
-1. **Evidence gate:** Is the problem repeated, consequential and poorly served by current tools or processes?
-2. **Comparative assessment:** Compare opportunities on user pain, frequency, business impact, strategic fit, confidence, integration complexity and implementation effort.
-
-RICE may be useful once reach, impact, confidence and effort can be estimated credibly. Numeric scores now would create false precision.
+- What project questions do PMs answer repeatedly during a typical week?
+- Where do they go to find the answer?
+- Which answers require manual reconciliation across tools?
+- What happens when information is missing, stale or contradictory?
+- How do they track requirement changes, risks, decisions and dependencies?
+- Which current dashboards or reports do they trust, and why?
+- What would they stop doing if a product reliably provided this information?
 
 ## What would change this ranking?
 
-- Jira or existing agency tooling already supports the workflow effectively.
-- Change requests are rare or low-impact.
-- The main pain is unclear contracts or weak governance rather than a software workflow.
-- The buyer does not value improved traceability enough to pay for it.
-- Integration effort or data-access constraints outweigh the benefit.
-- Research reveals a more frequent and costly adjacent problem.
+- Existing tools already provide an accurate, trusted project-wide view.
+- The main pain is process discipline or data quality rather than information fragmentation.
+- Users do not want another layer or cannot grant access to source systems.
+- AI cannot reliably preserve source context, freshness and traceability.
+- Research identifies one narrower workflow with substantially greater value.
 
 ## Next evidence to collect
 
-- Recent real change requests, including one handled smoothly and one that caused difficulty.
-- Current tools, documents, approval steps and handoffs.
-- How scope, cost, effort and schedule impacts are assessed.
-- Who can estimate, approve and communicate changes.
-- Time spent, rework, delays, disputes or missed expectations.
-- What Jira already handles and what is managed outside it.
-- Existing workarounds, integrations and competing products.
+- Observe two or three PMs preparing a project status update or answering stakeholder questions.
+- Ask for a recent example where project context was difficult to find.
+- Map the sources, handoffs and manual reconciliation steps.
+- Record frequency, time spent and consequences.
+- Identify existing tool features and workarounds.
+- Test whether users value a consolidated, source-linked answer enough to change their workflow.
