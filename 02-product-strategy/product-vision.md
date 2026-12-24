@@ -1,41 +1,59 @@
 # LaunchLoop — Product Vision
 
 **Status:** Working hypothesis — not validated with target customers  
-**Version:** 0.1
+**Version:** 0.2
 
 ## Vision statement
 
-Help software product and delivery teams turn scattered client feedback and changing requirements into shared, traceable decisions—so teams can respond with clarity without losing context or control.
+Help software delivery teams manage the business and delivery consequences of client-requested changes with clearer impact assessments, traceable decisions and coordinated approvals—while keeping engineering execution in the tools they already use.
 
 ## Product concept
 
-LaunchLoop is a proposed workspace connecting feedback intake, requirement context, product decisions and delivery follow-through. AI may assist with classification, summarisation, duplicate detection and drafting. People remain accountable for interpretation, prioritisation, commitments and approvals.
+LaunchLoop is a proposed workflow layer for client-facing software delivery teams. It would investigate the process between receiving a change request and reflecting an approved decision in delivery plans.
+
+The concept may connect client requests, agreed scope, effort and timeline assessments, stakeholder approvals and existing engineering work. Integration with tools such as Jira is a strategic hypothesis: LaunchLoop should complement established delivery systems rather than recreate their task-management capabilities.
+
+AI may assist with extracting request details, preparing impact summaries, identifying missing information and drafting communications. People remain accountable for estimates, commercial commitments, prioritisation and approvals.
 
 ## Intended users (hypotheses)
 
-- Client-side product owners or business stakeholders who submit feedback and change requests.
-- Product managers and business analysts who interpret requests and manage scope.
-- Engineering and QA teams who need clear context and traceability.
-- Delivery leads who coordinate expectations, decisions and progress.
+- Client stakeholders who request changes and need clear status and implications.
+- Delivery managers or project managers who coordinate scope, timelines and client expectations.
+- Business analysts or product managers who clarify requirements and assess change requests.
+- Engineering leads who provide feasibility, dependency and effort input.
+- Commercial or account stakeholders who may approve changes to cost or contractual scope.
+
+The buyer, day-to-day user and approver may be different roles. This needs validation.
 
 ## Value proposition (to validate)
 
-- **For clients:** clearer visibility into how feedback is understood and handled.
-- **For product teams:** less manual effort consolidating feedback and reconstructing context.
-- **For delivery teams:** more traceable decisions and fewer avoidable misunderstandings around scope.
+- **For delivery teams:** a clearer, more consistent process for assessing and coordinating change requests.
+- **For clients:** transparent explanations of options, impacts, decisions and next steps.
+- **For engineering teams:** preserve the existing execution workflow while receiving better-defined, approved changes.
+- **For business stakeholders:** a traceable record of scope decisions and their rationale.
 
 ## Strategic boundaries
 
-LaunchLoop is not intended to replace Jira, Linear or other delivery execution systems in its first iteration. It is not an autonomous product manager, an automatic prioritisation authority, or a generic chatbot.
+- Do not replace Jira, Linear or other engineering execution systems in the initial concept.
+- Do not assume an integration is automatically valuable; validate the actual handoffs and data needs.
+- Do not make AI the authority for effort estimates, delivery dates, pricing or approvals.
+- Do not build a generic chatbot or a full project-management suite.
+
+## Core problem hypothesis
+
+In some client-facing software delivery engagements, a change request may be recorded as a task, while its implications for agreed scope, effort, cost, timeline and approval are handled across separate conversations or documents. This may create coordination overhead or unclear commitments.
+
+**This is an unvalidated hypothesis, not an established industry fact.**
 
 ## Vision risks
 
-1. The underlying feedback/scope problem may not be frequent or costly enough.
-2. Existing project-management tools may already solve the problem adequately.
-3. Teams may resist adding another workspace.
-4. AI-generated classifications or summaries may omit nuance or create false confidence.
-5. The buyer, user and budget owner may be different people.
+1. Existing Jira configurations or agency-specific tools may already manage change control adequately.
+2. The workflow may vary too much by contract type, project model or agency size.
+3. Teams may resist another workspace even if it integrates with existing tools.
+4. The necessary commercial and delivery data may be sensitive or difficult to connect.
+5. AI-generated impact summaries may omit constraints or create false confidence.
+6. The buyer, user and budget owner may be different people.
 
 ## Validation needed
 
-Interview people across software agencies, product engineering firms and SaaS teams. Ask for recent examples of feedback moving from submission to decision and delivery. Seek observable work artefacts and current workarounds, not just opinions about the concept.
+Interview delivery managers, project managers, business analysts, engineering leads and client stakeholders. Ask them to walk through recent real change requests, from initial request to final decision and delivery update. Inspect current artefacts and handoffs where possible. Determine what Jira already handles, what happens outside it, how often the gap occurs and what consequences it creates.
