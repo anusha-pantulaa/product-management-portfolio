@@ -1,62 +1,45 @@
 # Product Management Portfolio
 
-A practical portfolio documenting product discovery, strategy, prioritisation, requirements, experimentation and delivery decisions through independent case studies.
+A focused portfolio demonstrating practical product management skills through a small number of evidence-aware case studies.
 
-## Featured case study: LaunchLoop
+## Featured case study: Improving Notion's Personal Productivity Experience
 
-**LaunchLoop** is an independent concept for an AI-powered project intelligence platform.
+**Product:** Notion  
+**Focus:** Personal habit tracking, life planning and consistency
 
-It explores how product and delivery managers might maintain a connected understanding of project requirements, deliverables, progress, decisions, risks and changes when information is distributed across documents, spreadsheets and delivery tools.
+This independent case study explores how Notion could better help people turn personal goals into consistent daily actions, without spending excessive time building and maintaining elaborate workspaces.
 
-The strategic direction is to complement existing systems such as Jira and documentation platforms, not replace their core execution capabilities.
+The starting point is a firsthand user experience: too much manual setup, repeated customisation inspired by attractive templates, difficulty sustaining routines, and eventually abandoning or rebuilding the system.
 
-This is an independent portfolio concept. It is not affiliated with or representative of any specific company.
+These observations are an initial problem hypothesis from one user's experience. They are not presented as validated findings about all Notion users.
 
-## Product principles
+**Working opportunity:** Reduce the effort between deciding to organise your life and actually following through on your plans.
 
-- Start with customer problems, not a preferred feature or technology.
-- Separate evidence, interpretation, assumptions and open questions.
-- Optimise for measurable customer and business outcomes, not feature volume.
-- Use AI to assist synthesis and repetitive work; keep consequential decisions reviewable by people.
-- Integrate with existing workflows where that creates clear customer value.
-- Validate desirability, usability, feasibility and business viability before scaling a solution.
-- Make trade-offs explicit and record why decisions were made.
+## Case study deliverables
 
-## Case study workflow
+1. [Problem definition](notion-personal-productivity/01-problem-definition.md) — user, context, observed friction and problem hypothesis.
+2. [Solution and user experience](notion-personal-productivity/02-solution-and-user-experience.md) — proposed experience and key user journey.
+3. [PRD and user stories](notion-personal-productivity/03-prd-and-user-stories.md) — requirements, stories and acceptance criteria.
+4. [Prioritisation and decisions](notion-personal-productivity/04-prioritisation-and-decisions.md) — MVP scope, trade-offs and success measures.
 
-1. **Product discovery** — industry context, customer segments, stakeholders, journey, problem hypotheses and research gaps.
-2. **Product strategy** — product vision, strategic focus, outcomes, opportunity prioritisation and decision log.
-3. **Product requirements** — target users, use cases, user stories, acceptance criteria and non-functional requirements.
-4. **Solution exploration** — workflows, low-fidelity prototypes and usability checks.
-5. **MVP definition** — scope, exclusions, dependencies and release approach.
-6. **Validation** — experiment design, evaluation criteria, AI quality and safety checks, and learning.
-7. **Case study** — the problem, evidence, choices, trade-offs, results and reflections.
+## Product management principles
+
+- Start with a real user problem, not a preferred feature or technology.
+- Separate observed experience from assumptions and validated findings.
+- Keep the solution focused on user outcomes.
+- Make scope and trade-offs explicit.
+- Define how success could be measured before claiming impact.
+- Do not invent research findings, metrics or product performance.
 
 ## Current status
 
-| Workstream | Status |
+| Deliverable | Status |
 |---|---|
-| Product discovery | In progress; hypotheses require validation |
-| Product strategy | Initial working draft; project intelligence direction selected |
-| Requirements and solution design | Not started |
-| MVP and validation | Not started |
-
-## Evidence labels
-
-- **Evidence:** directly supported by a cited source, observed behaviour or research input.
-- **Interpretation:** a reasoned explanation of what the evidence may mean.
-- **Hypothesis:** a proposition that still needs validation.
-- **Decision:** a deliberate choice, with rationale and known trade-offs.
-- **Unknown:** information needed before making a confident decision.
-
-Do not interpret illustrative examples, proposed metrics or unvalidated assumptions as actual customer findings or product performance.
-
-## Repository structure
-
-- `01-product-discovery/` — discovery work and research artefacts.
-- `02-product-strategy/` — vision, outcomes, strategic choices and prioritisation.
-- Later stages will be added as the case study progresses.
+| Problem definition | Initial draft based on firsthand experience |
+| Solution and user experience | Initial concept; needs refinement |
+| PRD and user stories | To be developed |
+| Prioritisation and decisions | To be developed |
 
 ## About this portfolio
 
-The goal is to demonstrate practical product thinking: framing ambiguous problems, connecting customer needs to business outcomes, making evidence-aware trade-offs, collaborating across functions and evaluating AI responsibly.
+The goal is to demonstrate the ability to understand users, frame problems, define useful product experiences, translate needs into requirements, prioritise work and make reasoned product decisions.
